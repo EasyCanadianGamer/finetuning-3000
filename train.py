@@ -38,7 +38,7 @@ WARMUP_RATIO        = 0.03
 LR_SCHEDULER        = "cosine"
 LOGGING_STEPS       = 25
 SAVE_STEPS          = 500
-MAX_STEPS           = -1  # -1 = full epoch; set a number to limit
+MAX_STEPS           = 10  # -1 = full epoch; set a number to limit
 
 # ── Load model + tokenizer via Unsloth ──────────────────────────────────────
 

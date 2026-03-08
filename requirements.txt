@@ -1,17 +1,15 @@
-# Core: Unsloth (installs torch, transformers, peft, trl, accelerate)
-# Install unsloth separately first — see README for exact pip command
-# because it needs --index-url for the right CUDA torch build
+# ThunderCompute A100 — DO NOT pip install torch, torchvision, torchaudio, or xformers.
+# PyTorch 2.10.0+cu128 and CUDA 12.8 are pre-installed system-wide.
+# Create venv with: python3 -m venv venv --system-site-packages
 
+# Unsloth (pulls in transformers, peft, trl, accelerate)
 unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
 
 # Dataset / HuggingFace
-datasets>=2.18.0
+datasets>=4.0.0
 huggingface_hub>=0.22.0
 
 # Utilities
-bitsandbytes>=0.43.0
-xformers>=0.0.25
-tqdm
-scipy
+bitsandbytes>=0.49.0
 sentencepiece
 protobuf
